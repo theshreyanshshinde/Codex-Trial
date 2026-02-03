@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Apex Sprint</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="hud">
+    <div class="hud__title">Neon Apex Sprint</div>
+    <div class="hud__stats">
+      <div>Lap: <span id="lap">0</span>/<span id="lapTotal">3</span></div>
+      <div>Time: <span id="timer">0.00</span>s</div>
+      <div>Status: <span id="status">Ready</span></div>
+    </div>
+    <div class="hud__controls">
+      <button id="startButton">Start</button>
+      <button id="restartButton" disabled>Restart</button>
+      <span class="hint">Use ⬆️⬇️⬅️➡️ or WASD</span>
+    </div>
+  </div>
+  <div class="game-frame">
+    <canvas id="game" width="960" height="600"></canvas>
+  </div>
+  <div class="footer">
+    Tip: Hit the inner line hard to feel the tires squeal!
+  </div>
+  <script src="../src/game.js"></script>
+</body>
+</html>
