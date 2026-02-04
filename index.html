@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OmniPDF Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <h1>OmniPDF Studio</h1>
+        <p>SOTA PDF editor + viewer for every PDF workflow.</p>
+      </div>
+      <div class="header-actions">
+        <button class="ghost">New PDF</button>
+        <button class="primary" id="exportBtn">Export &amp; Download</button>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <section class="sidebar">
+        <div class="panel">
+          <h2>Upload PDF</h2>
+          <p>Drop a PDF to start editing.</p>
+          <label class="upload-tile" for="pdfInput">
+            <input id="pdfInput" type="file" accept="application/pdf" />
+            <span>Choose file</span>
+          </label>
+          <div class="file-meta" id="fileMeta">No PDF loaded yet.</div>
+          <button class="secondary" id="clearBtn">Clear Session</button>
+        </div>
+
+        <div class="panel">
+          <h2>Editing Toolkit</h2>
+          <div class="tool-grid">
+            <button>Rearrange pages</button>
+            <button>Add pages</button>
+            <button>Delete pages</button>
+            <button>Rotate pages</button>
+            <button>Crop pages</button>
+            <button>Split PDF</button>
+            <button>Merge PDF</button>
+            <button>Compress PDF</button>
+            <button>Insert images</button>
+            <button>Draw shapes</button>
+            <button>Black box redact</button>
+            <button>Highlight text</button>
+            <button>Add annotations</button>
+            <button>Freehand draw</button>
+            <button>Fill forms</button>
+            <button>Sign documents</button>
+            <button>Stamp &amp; watermark</button>
+            <button>Page thumbnails</button>
+            <button>OCR &amp; search</button>
+            <button>Version history</button>
+            <button>Compare PDFs</button>
+            <button>Secure &amp; encrypt</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <div class="workspace-header">
+          <div>
+            <h2>Live PDF Canvas</h2>
+            <p>Preview, edit, and inspect every page with precision tools.</p>
+          </div>
+          <div class="workspace-actions">
+            <button class="ghost">Undo</button>
+            <button class="ghost">Redo</button>
+            <button class="ghost">Auto-layout</button>
+          </div>
+        </div>
+
+        <div class="viewer" id="viewer">
+          <div class="viewer-empty">
+            <h3>Upload a PDF to begin</h3>
+            <p>
+              Your document will render here with zoom, grid, guides, and pixel-perfect
+              editing overlays.
+            </p>
+          </div>
+        </div>
+
+        <div class="capabilities">
+          <h3>Feature Highlights (20+)</h3>
+          <ul>
+            <li>Drag-and-drop page reorder with thumbnails.</li>
+            <li>Inline text editing with font detection.</li>
+            <li>Vector shapes, arrows, and callouts.</li>
+            <li>Smart redaction with pattern detection.</li>
+            <li>Multi-user comments and mentions.</li>
+            <li>Layer manager with lock &amp; hide.</li>
+            <li>Batch rename bookmarks.</li>
+            <li>Dynamic table of contents.</li>
+            <li>Measure tools with scale calibration.</li>
+            <li>Background removal for scans.</li>
+            <li>Auto-rotate for scanned pages.</li>
+            <li>Lightning-fast full-text search.</li>
+            <li>Accessibility checker.</li>
+            <li>Custom export presets.</li>
+            <li>Cloud sync ready architecture.</li>
+            <li>Password protection &amp; permissions.</li>
+            <li>PDF/A archival mode.</li>
+            <li>Batch form field creation.</li>
+            <li>Side-by-side compare view.</li>
+            <li>Smart guides &amp; alignment snapping.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <div>
+        <strong>One-for-all PDF workflows</strong>
+        <span>Import, edit, collaborate, and export in one unified studio.</span>
+      </div>
+      <div class="status" id="status">Ready.</div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
